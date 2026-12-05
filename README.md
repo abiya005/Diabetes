@@ -23,13 +23,13 @@ pip install -r requirements.txt
 bash reproduce.sh
 ```
 
-About 20 minutes on a 2-core CPU. The script checks the input checksums, then reruns tuning,
+About 25 minutes on a 2-core CPU. The script checks the input checksums, then reruns tuning,
 training on ten seeds, inference and the duplicate-retention analysis. It then regenerates every
 table and figure in `reproduction/paper_outputs/` and finishes with `scripts/verify.py`, which
-compares all 400+ values quoted in the manuscript against `paper_outputs/numbers.json`:
+compares all 461 values quoted in the manuscript against `paper_outputs/numbers.json`:
 
 ```
-Checked 4xx reported values; skipped 12 hardware-dependent timings/sizes.
+Checked 461 reported values; skipped 12 hardware-dependent timings/sizes.
 All reported values reproduced exactly.
 ```
 
@@ -39,7 +39,7 @@ reported but not enforced.
 ## Run the tests
 
 ```bash
-pytest          # 23 tests, about 20 seconds
+pytest          # 23 tests, under a minute
 ```
 
 The tests cover the metric and statistics code (including DeLong against scikit-learn and Holm
