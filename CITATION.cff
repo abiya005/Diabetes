@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Integrated audit framework for ML-based diabetes screening: code, data and results"
+version: 1.0.0
+doi: 10.5281/zenodo.24854732
+license: MIT
+repository-code: "https://github.com/abiya005/Diabetes"
+authors:
+  - family-names: Thaleeparambil
+    given-names: Noeal Rajeev
+    email: noealrajeev.official@gmail.com
+    affiliation: "Christ (Deemed to be University), Bengaluru, India"
+  - name: "Gayathri M P"
+    affiliation: "Christ (Deemed to be University), Bengaluru, India"
+  - family-names: Biju
+    given-names: Abiya
+    affiliation: "Christ (Deemed to be University), Bengaluru, India"
+  - family-names: Yogish
+    given-names: Deepa
+    affiliation: "Christ (Deemed to be University), Bengaluru, India"
+keywords:
+  - diabetes screening
+  - algorithmic fairness
+  - robustness
+  - BRFSS

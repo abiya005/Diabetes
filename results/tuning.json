@@ -1,0 +1,38 @@
+{
+ "Logistic Regression": {
+  "params": {
+   "clf__C": 0.12742749857031335
+  },
+  "cv_auc": 0.8007415114046181,
+  "tune_s": 4.266533851623535
+ },
+ "Random Forest": {
+  "params": {
+   "clf__n_estimators": 200,
+   "clf__min_samples_leaf": 20,
+   "clf__max_features": "sqrt",
+   "clf__max_depth": 16
+  },
+  "cv_auc": 0.8025637434752024,
+  "tune_s": 65.93975758552551
+ },
+ "Linear SVM": {
+  "params": {
+   "clf__estimator__C": 10.0
+  },
+  "cv_auc": 0.8004480341444279,
+  "tune_s": 11.1674063205719
+ },
+ "XGBoost": {
+  "params": {
+   "clf__subsample": 1.0,
+   "clf__n_estimators": 200,
+   "clf__min_child_weight": 5,
+   "clf__max_depth": 3,
+   "clf__learning_rate": 0.03,
+   "clf__colsample_bytree": 1.0
+  },
+  "cv_auc": 0.8049508634754652,
+  "tune_s": 21.471761465072632
+ }
+}

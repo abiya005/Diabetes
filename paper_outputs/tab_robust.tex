@@ -1,0 +1,9 @@
+\begin{tabular}{@{}lcccccccccccc@{}}\toprule
+& \multicolumn{4}{c}{MCAR 20\%} & \multicolumn{4}{c}{MNAR 20\%} & \multicolumn{4}{c}{Corruption 20\%}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}\cmidrule(lr){10-13}
+Model & $\Delta$AUC & $\Delta$FNR$_{18\text{--}34}$ & $\Delta$FNR$_{65+}$ & $p$ & $\Delta$AUC & $\Delta$FNR$_{18\text{--}34}$ & $\Delta$FNR$_{65+}$ & $p$ & $\Delta$AUC & $\Delta$FNR$_{18\text{--}34}$ & $\Delta$FNR$_{65+}$ & $p$\\\midrule
+Logistic Regression & 0.019 $\pm$ 0.001 & 7.6 $\pm$ 3.1 & 4.7 $\pm$ 0.6 & 0.055 & 0.024 $\pm$ 0.001 & 14.5 $\pm$ 2.5 & 11.6 $\pm$ 0.5 & 0.055 & 0.045 $\pm$ 0.004 & 3.4 $\pm$ 1.9 & 14.6 $\pm$ 0.8 & 0.023\\
+Random Forest & 0.020 $\pm$ 0.001 & 9.8 $\pm$ 2.8 & 3.9 $\pm$ 0.6 & 0.023 & 0.025 $\pm$ 0.001 & 15.6 $\pm$ 3.5 & 10.4 $\pm$ 0.8 & 0.029 & 0.035 $\pm$ 0.002 & -2.5 $\pm$ 3.2 & 6.1 $\pm$ 0.8 & 0.023\\
+Linear SVM & 0.019 $\pm$ 0.001 & 7.8 $\pm$ 3.1 & 5.1 $\pm$ 0.6 & 0.055 & 0.024 $\pm$ 0.001 & 14.3 $\pm$ 2.5 & 12.4 $\pm$ 0.6 & 0.084 & 0.043 $\pm$ 0.004 & 2.6 $\pm$ 1.4 & 13.5 $\pm$ 0.8 & 0.023\\
+XGBoost & 0.020 $\pm$ 0.001 & 9.1 $\pm$ 2.6 & 3.4 $\pm$ 0.3 & 0.023 & 0.023 $\pm$ 0.001 & 14.1 $\pm$ 2.8 & 9.6 $\pm$ 0.8 & 0.023 & 0.037 $\pm$ 0.003 & 1.6 $\pm$ 3.2 & 12.4 $\pm$ 0.7 & 0.023\\
+\bottomrule\end{tabular}

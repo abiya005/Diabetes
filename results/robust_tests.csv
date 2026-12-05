@@ -1,0 +1,25 @@
+kind,model,pert,p,p_holm
+auc,Logistic Regression,MCAR,0.0009765625,0.01171875
+gap,Logistic Regression,MCAR,0.013671875,0.0546875
+auc,Logistic Regression,MNAR,0.0009765625,0.01171875
+gap,Logistic Regression,MNAR,0.013671875,0.0546875
+auc,Logistic Regression,Corruption,0.0009765625,0.01171875
+gap,Logistic Regression,Corruption,0.001953125,0.0234375
+auc,Random Forest,MCAR,0.0009765625,0.01171875
+gap,Random Forest,MCAR,0.00390625,0.0234375
+auc,Random Forest,MNAR,0.0009765625,0.01171875
+gap,Random Forest,MNAR,0.005859375,0.029296875
+auc,Random Forest,Corruption,0.0009765625,0.01171875
+gap,Random Forest,Corruption,0.001953125,0.0234375
+auc,Linear SVM,MCAR,0.0009765625,0.01171875
+gap,Linear SVM,MCAR,0.01953125,0.0546875
+auc,Linear SVM,MNAR,0.0009765625,0.01171875
+gap,Linear SVM,MNAR,0.083984375,0.083984375
+auc,Linear SVM,Corruption,0.0009765625,0.01171875
+gap,Linear SVM,Corruption,0.001953125,0.0234375
+auc,XGBoost,MCAR,0.0009765625,0.01171875
+gap,XGBoost,MCAR,0.001953125,0.0234375
+auc,XGBoost,MNAR,0.0009765625,0.01171875
+gap,XGBoost,MNAR,0.001953125,0.0234375
+auc,XGBoost,Corruption,0.0009765625,0.01171875
+gap,XGBoost,Corruption,0.001953125,0.0234375

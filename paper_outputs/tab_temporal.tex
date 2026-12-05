@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lccccccc@{}}\toprule
+Model & AUC 2021 & AUC loss & Recall (\%) & FPR (\%) & FNR$_{18\text{--}34}$ (\%) & FNR$_{65+}$ (\%) & Mean pred.\ $-$ obs.\\\midrule
+Logistic Regression & 0.793 $\pm$ 0.000 & 0.010 $\pm$ 0.002 & 76.5 $\pm$ 0.5 & 32.4 $\pm$ 0.5 & 72.3 $\pm$ 0.5 & 14.3 $\pm$ 0.4 & +0.218\\
+Random Forest & 0.797 $\pm$ 0.000 & 0.012 $\pm$ 0.002 & 76.4 $\pm$ 0.6 & 31.7 $\pm$ 0.6 & 77.7 $\pm$ 1.2 & 15.4 $\pm$ 0.4 & +0.208\\
+Linear SVM & 0.792 $\pm$ 0.000 & 0.010 $\pm$ 0.002 & 76.4 $\pm$ 0.5 & 32.4 $\pm$ 0.5 & 71.9 $\pm$ 0.8 & 14.5 $\pm$ 0.4 & -0.015\\
+XGBoost & 0.797 $\pm$ 0.000 & 0.013 $\pm$ 0.002 & 76.5 $\pm$ 0.7 & 31.9 $\pm$ 0.6 & 80.1 $\pm$ 0.6 & 15.2 $\pm$ 0.6 & +0.220\\
+\midrule
+ADA-adapted score & 0.743 $\pm$ 0.000 & 0.001 $\pm$ 0.002 & 83.2 $\pm$ 5.8 & 48.8 $\pm$ 9.4 & 83.9 $\pm$ 8.8 & 7.1 $\pm$ 3.9 & --\\
+Age+Sex only & 0.650 $\pm$ 0.000 & -0.007 $\pm$ 0.003 & 81.9 $\pm$ 0.0 & 57.8 $\pm$ 0.0 & 100.0 $\pm$ 0.0 & 0.0 $\pm$ 0.0 & --\\
+\bottomrule\end{tabular}

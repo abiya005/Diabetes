@@ -1,0 +1,7 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{5.3cm}>{\raggedright\arraybackslash}p{4.2cm}rr@{}}\toprule
+Model & Search space & Selected & CV AUC & Time (s)\\\midrule
+Logistic Regression & C: 20 values & C=0.127 & 0.801 & 4\\
+Random Forest & n estimators: \{100, 200\}; max depth: \{8, 12, 16, None\}; min samples leaf: \{1, 5, 20, 50\}; max features: \{sqrt, 0.33, 0.5\} & n estimators=200, min samples leaf=20, max features=sqrt, max depth=16 & 0.803 & 66\\
+Linear SVM & C: 20 values & C=10 & 0.800 & 11\\
+XGBoost & n estimators: \{100, 200, 400\}; max depth: \{3, 4, 5, 6, 8\}; learning rate: \{0.03, 0.05, 0.1, 0.2\}; subsample: \{0.7, 0.85, 1.0\}; colsample bytree: \{0.6, 0.8, 1.0\}; min child weight: \{1, 5, 20\} & subsample=1, n estimators=200, min child weight=5, max depth=3, learning rate=0.03, colsample bytree=1 & 0.805 & 21\\
+\bottomrule\end{tabular}
